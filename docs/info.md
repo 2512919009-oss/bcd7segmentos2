@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The circuit receives 4 binary inputs (W, X, Y, Z) and uses logic gates to convert them into signals that control a 7-segment display, showing numbers from 0 to 9.
 
 ## How to test
 
-Explain how to use your project
+Change the input values using the switches and check that the display shows the correct numbers from 0 to 9.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+A 7-segment display, 4 input switches, resistors and a power supply are needed to make the circuit work physically.
